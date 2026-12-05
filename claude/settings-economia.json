@@ -2,16 +2,28 @@
   "env": {
     "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "50"
   },
-  "enabledPlugins": {
-    "claude-seo@agricidaniel-claude-seo": false,
-    "figma@claude-plugins-official": false
-  },
   "hooks": {
     "SessionStart": [
-      { "hooks": [{ "type": "command", "command": "/usr/bin/python3 ~/.claude/hooks/economia-tokens.py", "timeout": 5 }] }
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/hooks/economia-tokens.py",
+            "timeout": 5
+          }
+        ]
+      }
     ],
     "UserPromptSubmit": [
-      { "hooks": [{ "type": "command", "command": "/usr/bin/python3 ~/.claude/hooks/economia-tokens.py", "timeout": 5 }] }
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ~/.claude/hooks/economia-tokens.py",
+            "timeout": 5
+          }
+        ]
+      }
     ]
   }
 }
