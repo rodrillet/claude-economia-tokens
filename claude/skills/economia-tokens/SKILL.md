@@ -28,7 +28,7 @@ Sugira `/compact <foco>` nomeando o que precisa sobreviver: objetivo, arquivos e
 
 ## Auditoria (quando pedirem para conferir o gasto)
 
-- `caveman tools stats`: a linha "Input reduction estimate" deve ser maior que 0%.
-- `~/.caveman/run/8787.json`: `mode` deve ser `compress`.
-- `caveman learn`: principais ralos de token.
+- `/context` mostra o que ocupa o contexto agora (arquivos, ferramentas, MCPs, memória).
+- `python3 ~/.claude/skills/economia-tokens/medir-gasto.py <data-da-instalação>` compara o gasto antes e depois, lendo só os transcripts locais.
+- Com o proxy Caveman: `caveman tools stats` ("Input reduction estimate" acima de 0%), `~/.caveman/run/8787.json` com `mode` `compress` e `caveman learn` para os principais ralos.
 - Relate os números observados. Não invente porcentagem de economia, e lembre que, na assinatura, o valor em dólar é só equivalente de API.
